@@ -1,3 +1,4 @@
+# One-line entry: a midnight honey-chilli butter toast recipe.
 # main.py — make.fun entry for "The Midnight Toast Recipe Contest"
 # (competition slug: u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 #
